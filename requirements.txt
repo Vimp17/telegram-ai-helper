@@ -1,0 +1,12 @@
+python-telegram-bot==13.7 
+google-api-python-client 
+google-auth-httplib2 
+keybert 
+transformers 
+torch
+sentencepiece 
+protobuf
+python-docx 
+PyPDF2
+markdown
+hf_xet

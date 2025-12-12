@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+aihelper/
+develop-eggs/
+dist/
+downloads/
+downloads/*
+*.egg
+*.egg-info/
+.installed.cfg
+*.manifest
+*.spec
+
+# Virtual Environment
+venv/
+env/
+.venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Config files with secrets
+config.json
+credentials.json
+*.key
+*.pem
+
+# Data files
+knowledge_base.csv
+*.db
+*.sqlite
+*.sqlite3
+
+# Model files
+models/
+*.bin
+*.pth
+*.h5
+*.model
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp files
+temp/
+tmp/
+
+bot.py
+bot3.py
